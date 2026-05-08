@@ -51,13 +51,6 @@ Built systems that handle enterprise-level demands. Fast APIs, optimized databas
 
 ---
 
-## 📊 GitHub Stats
-
-![Krupali's GitHub stats](https://github-readme-stats.vercel.app/api?username=vithlani&show_icons=true&theme=react&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vithlani&layout=compact&theme=react&hide_border=true)
-
----
-
 ## 📚 Read My Blogs on Medium
  
 I write about backend engineering, system design, cloud architecture, and everything I learn along the way.
