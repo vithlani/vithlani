@@ -81,4 +81,4 @@ I write about backend engineering, system design, cloud architecture, and everyt
 
 ---
 
-🚀 Always open to interesting conversations and collaborations and feedbacks!
+🚀 Always open to interesting conversations, collaborations and feedbacks!
